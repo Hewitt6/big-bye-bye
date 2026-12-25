@@ -1,15 +1,15 @@
 # BIG BYE-BYE
 
-My grandfather is a tailor. He speaks his language, I speak mine, and we have twelve words in common. They are sewn on buttons: you, me, eat, good, cold, big, home, work, sleep, money, careful, bye-bye.
+You are the grandchild. He is a tailor. He speaks his language, you speak yours, and between you there are twelve words, painted on buttons: you, me, eat, good, cold, big, home, work, sleep, money, careful, bye-bye.
 
-Tonight I have to tell him that I am going away.
+Tonight you have to tell him that you are going away.
 
-Lay one or two buttons on the table and pull the thread. That is all you can say, and he has an answer to each of the 156 sentences. Say "me cold" and he brings a blanket. Every misunderstanding is a present.
+Put one or two buttons on the thread and pull the needle. That is all you can say: 156 sentences, and he has 108 different answers. Say "me cold" and he brings a blanket.
 
 **Play:** https://hewitt6.github.io/big-bye-bye/
 
-Mouse, touch or keyboard, about six and a half minutes, with sound if you can.
+Mouse, touch or keyboard, about seven minutes, with sound if you can.
 
-Click or tap one or two buttons, then pull the needle. Keyboard: 1 to 9, 0, - and = lay the twelve buttons, space pulls the thread, M turns the sound off.
+Click or tap one or two buttons, then pull the needle. Keyboard: 1 to 9, 0, - and = put the twelve buttons on the thread, the space bar pulls it, M turns the sound off and on.
 
-The picture is cross-stitch, sewn live by code. Every sound is made in the browser, his voice too, and his language is invented: 38 words, nobody explains it. No images, no recordings, no trackers. Written with Claude Code; uses [three.js](https://threejs.org) (MIT, see `licenses.txt`).
+What you see is embroidery, drawn by code while you play; only the buttons, the needle, the thread and the thimble are solid. Every sound is computed in your browser, his voice too. His language is invented, and there are no subtitles. The game uses no image files, no recordings, no trackers. Written with Claude Code (Anthropic); the only library in it is [three.js](https://threejs.org) (MIT, see `licenses.txt`).
