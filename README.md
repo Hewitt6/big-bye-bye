@@ -1,6 +1,6 @@
 # BIG BYE-BYE
 
-You are the grandchild. He is a tailor. He speaks his language, you speak yours, and between you there are twelve words, painted on buttons: you, me, eat, good, cold, big, home, work, sleep, money, careful, bye-bye.
+Your grandfather is a tailor with a coal-black moustache. He speaks his language, you speak yours, and between you there are twelve words, painted on buttons: you, me, eat, good, cold, big, home, work, sleep, money, careful, bye-bye.
 
 Tonight you have to tell him that you are going away.
 
